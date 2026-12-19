@@ -1,7 +1,7 @@
 {
   "name": "canada-wildfires",
   "title": "Canada wildfires and area burned per year since 1959",
-  "description": "Canada's 2023 wildfires burned 17.6 million hectares, more than twice the area of any year since records began in 1959, and 2025 was the second worst at 8.7 million. Canada now has fewer fires than in the 1980s, but they burn more land. Fires and area burned per year for Canada and for each province, territory and Parks Canada, and by cause, from the Canadian National Fire Database (Natural Resources Canada).",
+  "description": "Canada's 2023 wildfires burned 17.6 million hectares, more than twice the area of any year since this record begins in 1959, and 2025 was the second worst at 8.7 million. Canada now has fewer fires than in the 1980s, but they burn more land. Fires and area burned per year for Canada and for each province, territory and Parks Canada, and by cause, from the Canadian National Fire Database (Natural Resources Canada).",
   "keywords": [
     "canada wildfires",
     "canada wildfires per year",
@@ -70,7 +70,7 @@
           {
             "name": "fires",
             "type": "integer",
-            "description": "Number of wildland fires reported by all Canadian fire management agencies.",
+            "description": "Number of wildland fires reported by all Canadian fire management agencies (early years undercount small fires; see README).",
             "constraints": {
               "minimum": 0
             }
@@ -153,7 +153,7 @@
           {
             "name": "fires",
             "type": "integer",
-            "description": "Number of wildland fires reported by the agency; empty where the agency reported none for that year.",
+            "description": "Number of wildland fires reported by the agency; empty means no data for that year, not zero.",
             "constraints": {
               "minimum": 0
             }
@@ -225,7 +225,7 @@
           {
             "name": "natural_fires",
             "type": "integer",
-            "description": "Fires with a natural cause, almost all lightning.",
+            "description": "Fires caused by lightning (the source's natural cause).",
             "constraints": {
               "minimum": 0
             }
@@ -233,7 +233,7 @@
           {
             "name": "natural_hectares",
             "type": "integer",
-            "description": "Area burned by fires with a natural cause.",
+            "description": "Area burned by fires caused by lightning.",
             "unit": "hectares",
             "constraints": {
               "minimum": 0

@@ -1,0 +1,13 @@
+{
+  "retrieved": "2026-12-19",
+  "userAgent": "datahub-commons-refresh/1.0 (+https://github.com/datasets; hello@datahub.io)",
+  "files": [
+    {
+      "name": "NFDB_point_stats.xlsx",
+      "url": "https://cwfis.cfs.nrcan.gc.ca/downloads/nfdb/fire_pnt/current_version/NFDB_point_stats.xlsx",
+      "lastModified": "Thu, 20 Aug 2026 21:35:10 GMT",
+      "bytes": 559586,
+      "sha256": "aca57f774056a316118d8476c35f383301cba5206c45996072626742d5de60ef"
+    }
+  ]
+}

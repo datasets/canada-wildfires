@@ -284,7 +284,7 @@
         ],
         "mark": {
           "type": "bar",
-          "color": "#b45309"
+          "color": "#111827"
         },
         "encoding": {
           "x": {
